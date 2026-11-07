@@ -1037,9 +1037,16 @@
   },
   {
     "date": "2026-10-30",
-    "gld_close": 358.64,
-    "gld_tonnes": 1045.1,
-    "gld_tonnes_chg": -0.4,
+    "gld_close": 376.91,
+    "gld_tonnes": 1097.2,
+    "gld_tonnes_chg": 51.7,
+    "gld_volume_m": null
+  },
+  {
+    "date": "2026-11-06",
+    "gld_close": 371.11,
+    "gld_tonnes": 1034.5,
+    "gld_tonnes_chg": -62.7,
     "gld_volume_m": null
   }
 ]
