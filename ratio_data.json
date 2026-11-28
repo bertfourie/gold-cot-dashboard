@@ -1206,5 +1206,13 @@
     "gs_ratio": 85.67,
     "slv_close": 36.97,
     "slv_tonnes": null
+  },
+  {
+    "date": "2026-11-27",
+    "gold_spot": 3639.6,
+    "silver_spot": 43.167,
+    "gs_ratio": 84.31,
+    "slv_close": 39.4,
+    "slv_tonnes": null
   }
 ]
