@@ -27870,5 +27870,31 @@
     "mm_cot_index": 40.4,
     "other_cot_index": 18.2,
     "nr_cot_index": 4.4
+  },
+  {
+    "date": "2026-12-21",
+    "open_interest": 370718,
+    "comm_long": 14914,
+    "comm_short": 15765,
+    "swap_long": 21819,
+    "swap_short": 213165,
+    "mm_long": 129294,
+    "mm_short": 23643,
+    "other_long": 90222,
+    "other_short": 26060,
+    "nr_long": 42156,
+    "nr_short": 19772,
+    "comm_net": -192197,
+    "mm_net": 105651,
+    "other_net": 64162,
+    "nr_net": 22384,
+    "comm_oi_ratio": -0.518445287253384,
+    "mm_oi_ratio": 0.2849902081905923,
+    "other_oi_ratio": 0.17307495185019342,
+    "nr_oi_ratio": 0.06038012721259826,
+    "comm_cot_index": 76.2,
+    "mm_cot_index": 32.7,
+    "other_cot_index": 22.3,
+    "nr_cot_index": 6.3
   }
 ]

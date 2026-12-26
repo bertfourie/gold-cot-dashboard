@@ -21438,5 +21438,25 @@
     "mm_cot_index": 5.5,
     "other_cot_index": 83.0,
     "nr_cot_index": 7.1
+  },
+  {
+    "date": "2026-12-21",
+    "oi": 113162,
+    "comm_net": -23248,
+    "mm_net": -3097,
+    "other_net": 14934,
+    "nr_net": 11411,
+    "comm_long": 26623,
+    "comm_short": 49871,
+    "mm_long": 14805,
+    "mm_short": 17902,
+    "comm_oi_ratio": -0.20543998868878247,
+    "mm_oi_ratio": -0.027367844329368517,
+    "other_oi_ratio": 0.13197009596861137,
+    "nr_oi_ratio": 0.10083773704953959,
+    "comm_cot_index": 100.8,
+    "mm_cot_index": 6.4,
+    "other_cot_index": 58.3,
+    "nr_cot_index": 15.8
   }
 ]
